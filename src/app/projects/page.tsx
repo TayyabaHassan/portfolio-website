@@ -39,7 +39,7 @@ const projects = [
     title: "Medical Laboratory Dashboard",
     description:
       "Interactive data visualization dashboard using powerbi featuring graphs and visuals to represent lab performance and statistics.",
-    img: "/images/pbi.png",
+    img: "/images/pbi.PNG",
     link: "https://github.com/TayyabaHassan/Labortory_Dashboard/tree/main",
   },
 ];
